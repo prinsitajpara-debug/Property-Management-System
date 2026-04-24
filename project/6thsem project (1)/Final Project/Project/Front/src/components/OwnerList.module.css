@@ -1,0 +1,30 @@
+#hhh {
+  background: whitesmoke;
+  padding: 10px 0px;
+}
+
+#ownerlist {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-gap: 20px;
+  background: whitesmoke;
+  padding-left: 20px;
+}
+
+#para {
+  padding: 20px 20px 0px;
+  margin: 10px;
+  background: rgba(251, 229, 202, 0.603);
+  border-radius: 10px;
+  box-shadow: 0px 0px 5px 3px rosybrown;
+  transition: all 0.5s;
+}
+
+#para:hover {
+  transform: scale(1.07);
+}
+
+#verify {
+  width: fit-content;
+  background: green;
+}

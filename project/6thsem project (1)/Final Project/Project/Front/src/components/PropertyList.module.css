@@ -1,0 +1,39 @@
+#propertycard {
+  background: rgb(233, 248, 240);
+  margin: 20px 50px;
+  padding: 20px;
+  border-radius: 10px;
+  display: flex;
+}
+
+#propertyimages {
+  /* width: 300px;
+  height: 300px; */
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  margin-left: 75px;
+}
+
+#propertyimages img {
+  width: 100%;
+  height: 100%;
+  object-fit: content;
+  border-radius: 10px;
+  margin: 10px;
+}
+
+#schedule {
+  width: 200px;
+  background: rgb(200, 120, 140);
+}
+
+#schedule a {
+  text-decoration: none;
+  color: white;
+}
+
+#schedule:hover {
+  background: rgb(150, 120, 140);
+
+}

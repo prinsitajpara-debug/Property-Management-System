@@ -1,0 +1,83 @@
+#bbb {
+  display: flex;
+  /* flex-direction: row; */
+  flex-direction: column;
+  align-items: center;
+  background: rgb(250, 230, 250);
+  padding: 25px 400px;
+}
+
+#bbb #opt {
+  width: 98.4%;
+  margin: 10px;
+  border-radius: 10px;
+}
+
+#bbb input[type="number"] {
+  margin-left: 5px;
+  padding: 7px;
+  width: 98.4%;
+  border-radius: 10px;
+  border: 1px solid grey;
+}
+
+#bbb p {
+  text-align: center;
+  color: green;
+}
+
+#searchbtn {
+  width: 35%;
+  font-size: 18px;
+  background: rgb(200, 120, 140);
+}
+
+#searchbtn:hover {
+  background: rgb(150, 120, 140);
+}
+
+#notfound {
+  text-align: center;
+  font-weight: bold;
+  font-size: 40px;
+  padding-top: 10px;
+}
+
+#resultItem {
+  display: flex;
+  justify-content: space-evenly;
+  background: rgb(233, 248, 240);
+  /* width: 100%; */
+  margin: 50px;
+  padding: 40px;
+}
+
+#tony {
+  width: 30%;
+}
+
+#stark {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-gap: 15px;
+  width: 60%;
+}
+
+#stark img {
+  border-radius: 10px;
+}
+
+#schedule {
+  width: 200px;
+  background: rgb(200, 120, 140);
+}
+
+#schedule a {
+  text-decoration: none;
+  color: white;
+}
+
+#schedule:hover {
+  background: rgb(150, 120, 140);
+
+}

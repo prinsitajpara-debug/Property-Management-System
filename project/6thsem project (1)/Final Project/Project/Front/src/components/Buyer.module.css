@@ -1,0 +1,19 @@
+/* #flexy {
+  display: flex;
+} */
+#aaa {
+  background-color: whitesmoke;
+  height: 100%;
+  text-align: center;
+  font-size: medium;
+
+}
+
+#aaa p {
+  text-align: left;
+  padding: 0px 30px;
+}
+
+#vvv {
+  background-color: aliceblue;
+}

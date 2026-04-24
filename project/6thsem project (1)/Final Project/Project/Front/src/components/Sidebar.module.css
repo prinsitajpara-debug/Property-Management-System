@@ -1,0 +1,10 @@
+.icon {
+  padding: 0px 10px 0px 0px;
+  height: 50px;
+  width: 50px;
+}
+
+.nav-item .active {
+  background-color: blue;
+  color: white;
+}

@@ -1,0 +1,31 @@
+#hh {
+  background: whitesmoke;
+  padding: 10px 0px;
+}
+
+#feedlist {
+  /* background: whitesmoke; */
+  padding: 20px 50px 50px 50px;
+  min-height: 100vh;
+}
+
+#feedback:nth-child(even) {
+  background: rgb(233, 233, 248);
+  padding: 10px;
+  margin: 20px 0px;
+}
+
+#feedback:nth-child(odd) {
+  background: rgb(225, 235, 245);
+  padding: 10px;
+  margin: 20px 0px;
+}
+
+#feedback {
+  transition: all 0.5s;
+  border-radius: 15px;
+}
+
+#feedback:hover {
+  transform: scale(1.05);
+}

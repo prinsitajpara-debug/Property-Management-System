@@ -1,0 +1,38 @@
+.container {
+  background: whitesmoke;
+  padding-left: 20px;
+  height: 100vh;
+}
+
+.container h1 {
+  padding-top: 10px;
+}
+
+.container form {
+  width: 60%;
+  background: transparent;
+  display: block;
+  margin: auto;
+  padding: 20px;
+}
+
+form div {
+  width: 100%;
+}
+
+
+form div textarea {
+  width: 96.5%;
+}
+
+#btn {
+  display: block;
+  width: 30%;
+  margin: auto;
+  background: rgb(200, 120, 140);
+  transition: all 0.3s;
+}
+
+#btn:hover {
+  background: rgb(150, 120, 140);
+}

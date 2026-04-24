@@ -1,0 +1,56 @@
+/* App.css */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.compo {
+  display: flex;
+}
+
+.sidebar {
+  width: 250px;
+  height: 100vh;
+  /* Full height */
+  position: fixed;
+  /* Fixes the sidebar */
+  top: 0;
+  left: 0;
+  background-color: #333;
+  color: white;
+  padding-top: 20px;
+  overflow-y: auto;
+  /* Enables scrolling within the sidebar if content overflows */
+}
+
+.sidebar ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.sidebar ul li {
+  padding: 8px;
+  text-align: center;
+}
+
+.sidebar ul li a {
+  color: white;
+  text-decoration: none;
+  display: block;
+}
+
+.sidebar ul li a:hover {
+  background-color: #575757;
+}
+
+.compo2 {
+  margin-left: 250px;
+  /* Same width as the sidebar */
+  padding: 20px;
+  width: calc(100% - 250px);
+  /* Adjust width to take the sidebar into account */
+  overflow-y: auto;
+  /* Enables scrolling for the main content */
+  height: 100vh;
+  /* Full height to ensure it can scroll */
+}

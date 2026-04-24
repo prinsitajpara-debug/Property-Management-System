@@ -1,0 +1,17 @@
+#profile {
+  background: whitesmoke;
+  padding: 20px;
+}
+
+#profile h1 {
+  font-family: "copperplate gothic light";
+}
+
+#update {
+  background: rgb(200, 120, 140);
+  width: 200px;
+}
+
+#update:hover {
+  background: rgb(150, 120, 140);
+}

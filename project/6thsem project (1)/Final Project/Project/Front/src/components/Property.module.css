@@ -1,0 +1,79 @@
+.propertylist {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  /* height: 100vh; */
+  background: rgb(245, 248, 248);
+}
+
+.propertycard {
+  border: 1px solid #ccc;
+  padding: 20px 40px;
+  border-radius: 8px;
+  width: 400px;
+  height: fit-content;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.6);
+  margin: 0px 0px 0px 45px;
+  background: rgb(250, 246, 250);
+}
+
+.propertyimages {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.propertyimage {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.updateForm {
+  position: fixed;
+  top: 20%;
+  left: 50%;
+  transform: translate(-50%, -20%);
+  background: #fff;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.updateForm form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.propertycard button {
+  /* margin: 5px 0px; */
+  background: rgb(200, 120, 140);
+  transition: all 0.5s;
+  width: 80%;
+  display: block;
+  margin: 7px auto;
+}
+
+.propertycard button:hover {
+  border-radius: 20px;
+  background: rgb(150, 120, 140);
+  transform: scale(1.08);
+}
+
+.updateForm button {
+  /* margin: 5px 0px; */
+  background: rgb(200, 120, 140);
+  transition: all 0.5s;
+  width: 80%;
+  display: block;
+  margin: 7px auto;
+}
+
+.updateForm button:hover {
+  border-radius: 20px;
+  background: rgb(150, 120, 140);
+  transform: scale(1.08);
+}
